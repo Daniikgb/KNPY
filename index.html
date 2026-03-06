@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KN PY | Streetwear & Sneakers</title>
+    <meta name="description"
+        content="KN PY - Streetwear futurista, calzados y accesorios de alta gama. Vive la revolución de la moda cyberpunk.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="scanline"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Items del carrito -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: <span id="cartTotal">Gs. 0</span></div>
+            <a href="#" class="neon-btn primary" id="checkoutBtn" style="width: 100%;">Finalizar Pedido</a>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <img src="logo.jpg" alt="KN PY Logo" style="height: 60px; width: auto; vertical-align: middle;">
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#shop">Tienda</a></li>
+                    <li><a href="#shop">Remeras</a></li>
+                    <li><a href="#shop">Pantalones</a></li>
+                    <li><a href="#shop">Shorts</a></li>
+                    <li><a href="#shop">Zapatos</a></li>
+                    <li><a href="#outfits">Outfits</a></li>
+                    <li><a href="#delivery">Entregas</a></li>
+                    <li><a href="#" id="contactBtn" class="neon-btn sm">Contacto</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobileMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg-text">KN PY</div>
+            <div class="hero-content container">
+                <h1 class="glitch-text">KN PY</h1>
+                <p>Streetwear & Sneakers</p>
+                <div class="hero-btns">
+                    <a href="#shop" class="neon-btn primary" id="heroShopBtn">Comprar ahora</a>
+                    <a href="#shop" class="neon-btn" id="heroZapatosBtn">Ver zapatos</a>
+                    <a href="#outfits" class="neon-btn">Ver outfits</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tienda Section -->
+        <section class="section-padding container" id="shop">
+            <h2 class="text-center">Nuevos Drops</h2>
+            <div class="product-grid" id="productGrid">
+                <!-- Productos renderizados dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Outfits Section -->
+        <section class="section-padding" id="outfits" style="background-color: var(--bg-secondary);">
+            <div class="container">
+                <h2>Los Outfits</h2>
+                <div id="outfitsGrid" class="product-grid">
+                    <!-- Outfits aquí -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery Section -->
+        <section class="section-padding container" id="delivery">
+            <h2>Clientes Satisfechos</h2>
+            <div class="product-grid" id="deliveryGrid">
+                <!-- Items de prueba social -->
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/595986831133" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Contact Modal -->
+    <div class="modal-overlay" id="contactModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h2 class="glitch-text" style="font-size: 1.5rem; margin-bottom: 2rem;">¿Dónde estamos?</h2>
+            <div class="contact-links">
+                <a href="https://wa.me/595986831133" target="_blank" class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <span>WhatsApp</span>
+                        <p>+595 986 831133</p>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/kn_py_/" target="_blank" class="contact-item">
+                    <i class="fab fa-instagram"></i>
+                    <div>
+                        <span>Instagram</span>
+                        <p>@kn_py_</p>
+                    </div>
+                </a>
+            </div>
+            <p
+                style="margin-top: 2rem; font-size: 0.7rem; color: var(--text-secondary); opacity: 0.5; font-family: 'Orbitron';">
+                SÍGUENOS PARA DROPS EXCLUSIVOS</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
